@@ -1,0 +1,1 @@
+compile.bat && out\main.exe

@@ -1,0 +1,1 @@
+clang++ main.cpp -g -o out/main.exe

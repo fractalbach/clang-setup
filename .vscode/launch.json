@@ -1,0 +1,12 @@
+{
+	"configurations": [
+		{
+			"name": "Launch",
+			"type": "lldb",
+			"request": "launch",
+			"program": "${workspaceFolder}/out/main.exe",
+			"cwd": "${workspaceFolder}",
+			"preLaunchTask": "compile",
+		}
+	]
+}
